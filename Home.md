@@ -6,3 +6,7 @@ Feature Overview:
 Variable/calibration naming guide:
 
 https://docs.google.com/document/d/1m2LrLcKOC3tww7hxFbMvPe4751fJsWpiNmNSi3TyVXA/edit
+
+ADAS Features
+
+https://docs.google.com/spreadsheets/d/1sPIrPzVEhTu0VShDWMVYs1RDvFfHYqvQmFxJ1eztjz0/edit#gid=139775999
